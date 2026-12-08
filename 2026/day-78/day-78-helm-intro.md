@@ -97,7 +97,7 @@ sys
 ```
 
 **Task 3 Proof (Bitnami MySQL Deployed via Helm & `bankappdb` Verified):**
-![Bitnami MySQL Helm Deployment and Database Verification](screenshots/task-3-helm-mysql-deploy.png)
+<img width="2940" height="1844" alt="image" src="https://github.com/user-attachments/assets/6fd88a44-3ee9-4909-aa37-bab3ee4e6082" />
 
 ---
 
@@ -160,7 +160,7 @@ bankapp-mysql-v2-0   2/2     Running   0          2m36s
 ```
 
 **Task 4 Proof (`helm list` Showing Both `bankapp-mysql` and `bankapp-mysql-v2` Releases):**
-![Helm List Showing Deployed Releases](screenshots/task-4-helm-list-releases.png)
+<img width="2940" height="1848" alt="image" src="https://github.com/user-attachments/assets/d8798996-5b9a-469d-9fa9-2c6e5c53d1f4" />
 
 ---
 
@@ -191,7 +191,7 @@ sh.helm.release.v1.bankapp-mysql.v3   helm.sh/release.v1   1      2m55s
 ```
 
 **Task 5 Proof (`helm history` Showing Upgrade & Rollback Revisions + Helm Release Secrets):**
-![Helm History Upgrade and Rollback Revisions](screenshots/task-5-helm-upgrade-rollback.png)
+<img width="2940" height="1842" alt="image" src="https://github.com/user-attachments/assets/82ec13fd-a722-4314-959c-a51e35763613" />
 
 ---
 
@@ -270,4 +270,4 @@ No resources found in default namespace.
 ```
 
 **Task 6 Proof (Pulled Chart Structure, `Chart.yaml` Metadata & Go Template Syntax):**
-![Bitnami MySQL Helm Chart Structure and Go Templates](screenshots/task-6-helm-chart-structure.png)
+<img width="2940" height="1846" alt="image" src="https://github.com/user-attachments/assets/8918f5f3-56f4-40b8-9f49-1b882686b49c" />
