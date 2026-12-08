@@ -1,4 +1,4 @@
-# Day 78: Introduction to Helm and Chart Basics
+# Day 78: Introduction to Helm and Chart Basic
 
 This document covers my hands-on execution of Day 78 of the #90DaysOfDevOps challenge. Today I installed **Helm (`v4.3.0`)**, spun up a 3-node **Kind** Kubernetes cluster (`v1.35.0`), explored the **AI-BankApp** raw Kubernetes manifests, deployed and customized **Bitnami MySQL** via CLI overrides and a declarative `values.yaml` file, practiced release lifecycle operations (**install, upgrade, history, rollback, uninstall**), and dissected the internal anatomy of a production Helm chart.
 
